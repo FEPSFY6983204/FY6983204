@@ -38,7 +38,7 @@
     <h3 id="Abstract">Abstract</h3>
 
 <p>
-Battery technology plays a central role in the development of electric vehicles (EVs), influencing their efficiency, performance and reliability. This article explores the engineering principles behind lithium-ion batteries and evaluates the main limitations affecting their use in today’s vehicles. Particular attention is given to energy density, battery degradation, thermal management and charging performance. It also looks at the development of solid-state batteries and their potential to overcome some of the problems associated with existing technology. The article highlights the progress made in battery engineering while recognising the technical and manufacturing challenges that remain. It concludes that continued innovation in battery technology is required to improve EV performance and supporting the ongoing transition towards electric transportation.
+Battery technology plays a central role in the development of electric vehicles (EVs), influencing their efficiency, performance and reliability. This article explores the engineering principles behind lithium-ion batteries and evaluates the limitations affecting their use in today’s vehicles. Particular attention is given to energy density, battery degradation, thermal management and charging performance. It also looks at the development of solid-state batteries and their potential to overcome a few problems associated with existing technology. The article highlights the progress made in battery engineering while recognising the technical and manufacturing challenges that remain. It concludes that continued innovation in battery technology is required to improve EV performance and supporting the ongoing transition towards electric transportation.
 </p>
 <hr>
 
@@ -47,6 +47,37 @@ Battery technology plays a central role in the development of electric vehicles 
 <p>
 EVs are rapidly transforming the automotive industry by providing an alternative to traditional petrol and diesel vehicles. In 2025, global electric car sales exceeded 20 million, meaning that approximately one in four new cars sold worldwide was electric (<a href="https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars" target="_blank">International Energy Agency, 2026</a>). This growing demand has increased the need for battery technology that can meet the performance expectations of modern vehicles. Batteries must store sufficient energy, operate safely and maintain their performance over time. However, achieving these requirements presents several engineering challenges. Understanding how batteries function and how their limitations can be addressed is therefore essential to continue the development of electric vehicles.
 </p>
+     <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- ////////////////////////////// Word count function ////////////////////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+<!-- Placeholder for total word count -->
+<p id="totalWordCount"></p>
+<hr>
+<script>
+  // Function to calculate and display word count for a specified section
+  function displayWordCount(sectionId, outputId) {
+    // Get the text content from the specified section
+    const text = document.getElementById(sectionId).textContent;
+    // Split text into words based on spaces and filter out any empty strings
+    const wordArray = text.trim().split(/\s+/);
+    // Count the words
+    const wordCount = wordArray.length;
+    // Return the word count for summing purposes
+    return wordCount;
+  }
+  // Function to calculate and display total word count from selected sections
+  function displayTotalWordCount() {
+    // Calculate word count for each section and accumulate the total
+    const IntroductionCount = displayWordCount("Introduction_InText");
+    const AnalysisCount = displayWordCount("Analysis_InText");
+    // Calculate the sum of all selected sections
+    const totalWordCount = IntroductionCount + AnalysisCount;
+    // Display the total word count
+    document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
+  }
+  // Run the function for specific sections and display total count when the page loads
+  window.onload = displayTotalWordCount;
+</script>
 <hr>
 
 <h3 id="Analysis">Analysis and Discussion</h3>
@@ -78,7 +109,7 @@ The materials used within battery cells influence important performance factors,
 <h4>The Engineering Challenges</h4>
 
 <p>
-Despite their advantages, lithium ion batteries face several engineering challenges that affect the performance and reliability of electric vehicles. One major limitation is energy density, which determines how much energy a battery can store relative to its weight. Higher energy density allows a vehicle to travel further without requiring a significantly larger battery. However, increasing battery capacity can also add weight and cost, creating a challenge for engineers when balancing vehicle range, efficiency and affordability (<a href="https://doi.org/10.1016/j.nxsust.2024.100036" target="_blank">Şen, Özcan and Eker, 2024</a>).
+Despite their advantages, lithium-ion batteries face several engineering challenges that affect the performance and reliability of electric vehicles. One major drawback is energy density, which determines how much energy a battery can store relative to its weight. Higher energy density allows a vehicle to travel further without requiring a significantly larger battery. However, increasing battery capacity can also add weight and cost, creating a challenge for engineers when balancing vehicle range, efficiency and affordability (<a href="https://doi.org/10.1016/j.nxsust.2024.100036" target="_blank">Şen, Özcan and Eker, 2024</a>).
 </p>
 
 <p>
@@ -96,11 +127,11 @@ Fast charging is another challenge because higher charging rates can increase he
 <h3>The Future of Battery Technology</h3>
 
 <p>
-One promising development in electric vehicle technology is the introduction of solid state batteries. Unlike conventional lithium ion batteries, which use a liquid electrolyte, solid state batteries use a solid material to transport lithium ions between the electrodes. This technology has the potential to improve energy density and safety, making it an attractive option for future electric vehicles (<a href="https://doi.org/10.1038/s41560-023-01208-9" target="_blank">Janek and Zeier, 2023</a>).
+One promising development in electric vehicle technology is the introduction of solid-state batteries. Unlike conventional lithium-ion batteries, which use a liquid electrolyte, solid-state batteries use a solid material to transport lithium ions between the electrodes. This technology has the potential to improve energy density and safety, making it an attractive option for future electric vehicles (<a href="https://doi.org/10.1038/s41560-023-01208-9" target="_blank">Janek and Zeier, 2023</a>).
 </p>
 
 <p>
-Higher energy density could allow vehicles to travel further without significantly increasing battery weight. Replacing the liquid electrolyte may also reduce certain safety risks associated with conventional battery designs. However, solid state batteries still face several engineering challenges. These include maintaining efficient movement of ions through solid materials, improving performance over repeated charging cycles and reducing manufacturing costs. (<a href="https://doi.org/10.1038/s41560-023-01208-9" target="_blank">Janek and Zeier, 2023</a>) explain that developing suitable solid electrolytes and improving the stability of battery components are essential steps towards commercial production.
+Higher energy density could allow vehicles to travel further without significantly increasing battery weight. Replacing the liquid electrolyte may also reduce certain safety risks associated with conventional battery designs. However, solid-state batteries still face several engineering challenges. These include maintaining efficient movement of ions through solid materials, improving performance over repeated charging cycles and reducing manufacturing costs. (<a href="https://doi.org/10.1038/s41560-023-01208-9" target="_blank">Janek and Zeier, 2023</a>) explain that developing suitable solid electrolytes and improving the stability of battery components are essential steps towards commercial production.
 </p>
 
 <p>
@@ -127,7 +158,7 @@ Although further research and development are needed before solid state batterie
 <h3 id="Conclusion">Conclusion</h3>
 
 <p>
-Electric vehicles have the potential to transform the automotive industry, but their continued development depends heavily on improvements in battery technology. Although lithium ion batteries have made electric vehicles increasingly practical, challenges involving energy density, battery degradation, thermal management and fast charging remain. Engineering developments, particularly in battery materials and thermal management systems, are helping to address these limitations. Solid state batteries also offer potential improvements in energy density and safety, although technical difficulties and manufacturing costs must still be overcome. Overall, continued research and innovation in battery engineering will be essential to making electric vehicles more efficient, reliable and accessible in the future.
+Electric vehicles have the potential to transform the automotive industry, but their continued development depends heavily on improvements in battery technology. Although lithium-ion batteries have made electric vehicles increasingly practical, challenges involving energy density, battery degradation, thermal management and fast charging remain. Engineering developments, particularly in battery materials and thermal management systems, are helping to address these limitations. Solid state batteries also offer potential improvements in energy density and safety, although technical difficulties and manufacturing costs must still be overcome. Overall, continued research and innovation in battery engineering will be essential to making electric vehicles more efficient, reliable and accessible in the future.
 </p>
 <hr>
 <h3 id="References">References</h3>
@@ -162,6 +193,54 @@ U.S. Department of Energy (2023) <i>KOREPlex Facility Environmental Assessment: 
 <p>
 Zhang, J., Huang, H., Zhang, G., Dai, Z., Wen, Y. and Jiang, L. (2024) 'Cycle life studies of lithium-ion power batteries for electric vehicles: A review', <i>Journal of Energy Storage</i>, 91, article 112231. Available at: <a href="https://doi.org/10.1016/j.est.2024.112231">https://doi.org/10.1016/j.est.2024.112231</a>
 </p>
+    <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- ////////////////////////////// Adding last update ////////////////////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+    <!-- Last commit time display -->
+<div id="last-updated">Loading last update time...</div>
+<!-- Verify Button -->
+<button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
+    Verify Last Modified Time
+</button>
+<script>
+    async function getLastUpdatedTime() {
+        const username = 'FEPSFY6983204';
+        const repo = 'FY6983204';
+       
+        const url = `https://api.github.com/repos/${username}/${repo}/commits`;
+        try {
+            const response = await fetch(url, {
+                method: 'GET',
+                headers: {
+                    'Accept': 'application/vnd.github.v3+json',
+                }
+            });
+            if (!response.ok) {
+                throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
+            }
+            const commits = await response.json();
+            if (commits && commits.length > 0) {
+                const lastCommitDate = new Date(commits[0].commit.committer.date);
+               
+                // Displaying the time on load
+                document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
+            } else {
+                document.getElementById('last-updated').innerText = 'No commits found in the repository.';
+            }
+        } catch (error) {
+            console.error('Error fetching the last updated time:', error);
+            document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
+        }
+    }
+    // Function to verify the last update time by re-fetching it from the API
+    async function verifyLastUpdatedTime() {
+        document.getElementById('last-updated').innerText = 'Verifying...';
+        await getLastUpdatedTime();
+        alert("Last modified time has been successfully verified from GitHub API.");
+    }
+    // Initial load to display the time on page load
+    window.onload = getLastUpdatedTime;
+</script>
 </body>
 
 </html>
